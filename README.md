@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <title>Laboratório Web</title>
-
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -11,18 +10,15 @@
             margin: 0;
             padding: 0;
         }
-
         header {
             background-color: #1f4e79;
             color: white;
             padding: 15px;
             text-align: center;
         }
-
         main {
             padding: 20px;
         }
-
         .card {
             background-color: white;
             padding: 15px;
@@ -30,22 +26,18 @@
             border-radius: 8px;
             box-shadow: 0 0 5px rgba(0,0,0,0.2);
         }
-
         img {
             width: 200px;
             border-radius: 8px;
         }
-
         a {
             color: #1f4e79;
             text-decoration: none;
             font-weight: bold;
         }
-
         a:hover {
             color: red;
         }
-
         button {
             background-color: #1f4e79;
             color: white;
@@ -54,11 +46,9 @@
             border-radius: 5px;
             cursor: pointer;
         }
-
         button:hover {
             background-color: #163a5c;
         }
-
         footer {
             background-color: #1f4e79;
             color: white;
@@ -76,14 +66,12 @@
 </header>
 
 <main>
-
     <div class="card">
         <h2>Sobre o aluno</h2>
         <p>Nome: __________________</p>
         <p>Turma: __________________</p>
         <p>Data: ____ / ____ / ______</p>
     </div>
-
     <div class="card">
         <h2>Conteúdos aprendidos</h2>
         <ul>
@@ -93,12 +81,10 @@
             <li>Estilização com CSS</li>
         </ul>
     </div>
-
     <div class="card">
         <h2>Imagem de exemplo</h2>
         <img src="https://via.placeholder.com/200">
     </div>
-
     <div class="card">
         <h2>Link de exemplo</h2>
         <p>
@@ -107,7 +93,6 @@
             </a>
         </p>
     </div>
-
     <div class="card">
         <h2>Interação</h2>
         <button onclick="mostrarMensagem()">Clique aqui</button>
